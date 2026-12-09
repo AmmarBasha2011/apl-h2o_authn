@@ -1,20 +1,20 @@
 {
-  "name": "h2o_authn",
-  "package": "h2o-authn",
-  "version": "1.0.0",
-  "title": "مكتبة h2o_authn — مكتبة h2o_authn للغة APL للغة APL",
-  "description": "مكتبة h2o_authn للغة APL. كلمات عربية للغة APL تلف حزمة h2o_authn.",
-  "entry": "h2o_authn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "h2o-authn"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "h2o_authn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-h2o_authn"
+ "name": "h2o_authn",
+ "package": "h2o-authn",
+ "version": "1.0.0",
+ "title": "مكتبة h2o_authn للغة APL",
+ "description": "مكتبة h2o_authn للغة APL. كلمات عربية للغة APL تلف حزمة h2o_authn.",
+ "entry": "h2o_authn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "h2o-authn"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "h2o_authn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-h2o_authn"
 }
