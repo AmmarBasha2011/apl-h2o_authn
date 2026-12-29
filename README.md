@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة h2o_authn للغة APL
 
 مكتبة h2o_authn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `h2o_authn`.
